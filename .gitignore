@@ -46,3 +46,15 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# Ajouts du ménage du 12 déc. 2026
+# Paquets compilés : à déposer dans les Releases GitHub, pas dans Git
+*.apk
+*.aab
+# Clé de signature : jamais dans le dépôt (il est public)
+*.jks
+*.keystore
+key.properties
+# Fichiers créés par Windows
+Thumbs.db
+desktop.ini
